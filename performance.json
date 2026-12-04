@@ -20030,17 +20030,17 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 596,
-    "alcance": 366,
+    "views": 599,
+    "alcance": 367,
     "likes": 26,
     "comentarios": 0,
     "partilhas": 12,
     "saves": 1,
-    "tempo_medio_s": 13.0
+    "tempo_medio_s": 13.1
    },
    "nota": "",
    "publicado_em": "2026-09-10T18:05:07+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-10T18:12",
@@ -37807,6 +37807,15 @@
      "comentarios": 0,
      "partilhas": 12,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 599,
+     "alcance": 367,
+     "likes": 26,
+     "comentarios": 0,
+     "partilhas": 12,
+     "saves": 1
     }
    ]
   },
@@ -37824,17 +37833,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-15T10:21:50+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 1689,
-     "alcance": 1312,
-     "likes": 31,
-     "comentarios": 1,
-     "partilhas": 3,
-     "saves": 3
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 1689,
@@ -55825,6 +55825,15 @@
      "comentarios": 1,
      "partilhas": 3,
      "saves": 3
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1729,
+     "alcance": 1333,
+     "likes": 32,
+     "comentarios": 1,
+     "partilhas": 3,
+     "saves": 3
     }
    ]
   },
@@ -55850,7 +55859,7 @@
    "estado": "publicado",
    "publicado": "2026-08-30",
    "metricas": {
-    "views": 3022,
+    "views": 3023,
     "alcance": 2411,
     "likes": 94,
     "comentarios": 4,
@@ -55860,17 +55869,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-30T09:56:31+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 2940,
-     "alcance": 2360,
-     "likes": 91,
-     "comentarios": 4,
-     "partilhas": 24,
-     "saves": 13
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 2940,
@@ -73861,6 +73861,15 @@
      "comentarios": 4,
      "partilhas": 24,
      "saves": 13
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 3023,
+     "alcance": 2411,
+     "likes": 94,
+     "comentarios": 4,
+     "partilhas": 24,
+     "saves": 13
     }
    ]
   },
@@ -73878,17 +73887,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-23T09:51:38+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 2277,
-     "alcance": 1628,
-     "likes": 57,
-     "comentarios": 1,
-     "partilhas": 3,
-     "saves": 1
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 2277,
@@ -91879,6 +91879,15 @@
      "comentarios": 1,
      "partilhas": 3,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2339,
+     "alcance": 1648,
+     "likes": 58,
+     "comentarios": 1,
+     "partilhas": 3,
+     "saves": 1
     }
    ]
   },
@@ -91926,17 +91935,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-27T18:27:15+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 844,
-     "alcance": 634,
-     "likes": 29,
-     "comentarios": 0,
-     "partilhas": 4,
-     "saves": 0
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 844,
@@ -109927,6 +109927,15 @@
      "comentarios": 0,
      "partilhas": 4,
      "saves": 0
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 901,
+     "alcance": 661,
+     "likes": 30,
+     "comentarios": 0,
+     "partilhas": 4,
+     "saves": 0
     }
    ]
   },
@@ -109944,17 +109953,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-16T17:35:07+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 1520,
-     "alcance": 1086,
-     "likes": 32,
-     "comentarios": 0,
-     "partilhas": 6,
-     "saves": 1
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 1520,
@@ -127945,6 +127945,15 @@
      "comentarios": 0,
      "partilhas": 6,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1573,
+     "alcance": 1115,
+     "likes": 33,
+     "comentarios": 0,
+     "partilhas": 6,
+     "saves": 1
     }
    ]
   },
@@ -127952,17 +127961,17 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 860,
-    "alcance": 596,
+    "views": 862,
+    "alcance": 597,
     "likes": 22,
     "comentarios": 3,
     "partilhas": 9,
     "saves": 2,
-    "tempo_medio_s": 15.7
+    "tempo_medio_s": 15.8
    },
    "nota": "",
    "publicado_em": "2026-09-13T09:35:07+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-13T10:00",
@@ -145009,6 +145018,15 @@
      "comentarios": 3,
      "partilhas": 9,
      "saves": 2
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 862,
+     "alcance": 597,
+     "likes": 22,
+     "comentarios": 3,
+     "partilhas": 9,
+     "saves": 2
     }
    ]
   },
@@ -145046,7 +145064,7 @@
    "estado": "publicado",
    "publicado": "2026-08-20",
    "metricas": {
-    "views": 708,
+    "views": 709,
     "alcance": 395,
     "likes": 24,
     "comentarios": 0,
@@ -145056,17 +145074,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-20T18:11:07+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 522,
-     "alcance": 301,
-     "likes": 19,
-     "comentarios": 0,
-     "partilhas": 1,
-     "saves": 3
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 522,
@@ -163057,6 +163066,15 @@
      "comentarios": 0,
      "partilhas": 1,
      "saves": 3
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 709,
+     "alcance": 395,
+     "likes": 24,
+     "comentarios": 0,
+     "partilhas": 1,
+     "saves": 3
     }
    ]
   },
@@ -163074,17 +163092,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-11T18:00:08+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 1394,
-     "alcance": 951,
-     "likes": 46,
-     "comentarios": 4,
-     "partilhas": 8,
-     "saves": 1
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 1394,
@@ -181069,6 +181078,15 @@
     },
     {
      "t": "2026-12-04T13:30",
+     "views": 1434,
+     "alcance": 966,
+     "likes": 47,
+     "comentarios": 4,
+     "partilhas": 8,
+     "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
      "views": 1434,
      "alcance": 966,
      "likes": 47,
@@ -201143,8 +201161,8 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 5099,
-    "alcance": 4260,
+    "views": 5101,
+    "alcance": 4261,
     "likes": 76,
     "comentarios": 3,
     "partilhas": 47,
@@ -201153,17 +201171,8 @@
    },
    "nota": "",
    "publicado_em": "2026-09-01T17:58:55+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 4964,
-     "alcance": 4149,
-     "likes": 71,
-     "comentarios": 3,
-     "partilhas": 45,
-     "saves": 45
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 4964,
@@ -219154,6 +219163,15 @@
      "comentarios": 3,
      "partilhas": 47,
      "saves": 44
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 5101,
+     "alcance": 4261,
+     "likes": 76,
+     "comentarios": 3,
+     "partilhas": 47,
+     "saves": 44
     }
    ]
   },
@@ -219161,8 +219179,8 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 1033,
-    "alcance": 737,
+    "views": 1035,
+    "alcance": 738,
     "likes": 25,
     "comentarios": 0,
     "partilhas": 10,
@@ -219171,7 +219189,7 @@
    },
    "nota": "",
    "publicado_em": "2026-09-19T09:58:09+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-19T10:00",
@@ -234634,6 +234652,15 @@
      "comentarios": 0,
      "partilhas": 10,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1035,
+     "alcance": 738,
+     "likes": 25,
+     "comentarios": 0,
+     "partilhas": 10,
+     "saves": 1
     }
    ]
   },
@@ -234641,8 +234668,8 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 610,
-    "alcance": 415,
+    "views": 613,
+    "alcance": 417,
     "likes": 21,
     "comentarios": 0,
     "partilhas": 9,
@@ -234651,7 +234678,7 @@
    },
    "nota": "",
    "publicado_em": "2026-09-12T09:57:25+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-12T10:00",
@@ -251968,6 +251995,15 @@
      "comentarios": 0,
      "partilhas": 9,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 613,
+     "alcance": 417,
+     "likes": 21,
+     "comentarios": 0,
+     "partilhas": 9,
+     "saves": 1
     }
    ]
   },
@@ -252003,17 +252039,8 @@
    },
    "nota": "",
    "publicado_em": "2026-08-25T18:00:16+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 2154,
-     "alcance": 1679,
-     "likes": 32,
-     "comentarios": 2,
-     "partilhas": 27,
-     "saves": 17
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 2154,
@@ -270004,6 +270031,15 @@
      "comentarios": 2,
      "partilhas": 27,
      "saves": 17
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2218,
+     "alcance": 1704,
+     "likes": 34,
+     "comentarios": 2,
+     "partilhas": 27,
+     "saves": 17
     }
    ]
   },
@@ -270029,27 +270065,18 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 755,
-    "alcance": 398,
+    "views": 759,
+    "alcance": 400,
     "likes": 26,
     "comentarios": 0,
     "partilhas": 12,
     "saves": 0,
-    "tempo_medio_s": 14.9
+    "tempo_medio_s": 15.0
    },
    "nota": "",
    "publicado_em": "2026-09-06T11:51:48+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 644,
-     "alcance": 346,
-     "likes": 23,
-     "comentarios": 0,
-     "partilhas": 12,
-     "saves": 0
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 645,
@@ -288040,6 +288067,15 @@
      "comentarios": 0,
      "partilhas": 12,
      "saves": 0
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 759,
+     "alcance": 400,
+     "likes": 26,
+     "comentarios": 0,
+     "partilhas": 12,
+     "saves": 0
     }
    ]
   },
@@ -288077,8 +288113,8 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 764,
-    "alcance": 488,
+    "views": 767,
+    "alcance": 492,
     "likes": 23,
     "comentarios": 1,
     "partilhas": 10,
@@ -288087,7 +288123,7 @@
    },
    "nota": "",
    "publicado_em": "2026-09-20T09:55:06+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-20T10:01",
@@ -303280,6 +303316,15 @@
      "comentarios": 1,
      "partilhas": 10,
      "saves": 2
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 767,
+     "alcance": 492,
+     "likes": 23,
+     "comentarios": 1,
+     "partilhas": 10,
+     "saves": 2
     }
    ]
   },
@@ -303287,8 +303332,8 @@
    "estado": "ideia",
    "publicado": "",
    "metricas": {
-    "views": 2404,
-    "alcance": 1880,
+    "views": 2410,
+    "alcance": 1882,
     "likes": 28,
     "comentarios": 5,
     "partilhas": 12,
@@ -303297,7 +303342,7 @@
    },
    "nota": "",
    "publicado_em": "2026-10-16T17:50:04+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-19T19:49",
@@ -313324,6 +313369,15 @@
      "comentarios": 5,
      "partilhas": 12,
      "saves": 3
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2410,
+     "alcance": 1882,
+     "likes": 28,
+     "comentarios": 5,
+     "partilhas": 12,
+     "saves": 3
     }
    ]
   },
@@ -313350,17 +313404,8 @@
     "tempo_medio_s": 10.6
    },
    "publicado_em": "2026-08-13T18:00:05+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 967,
-     "alcance": 506,
-     "likes": 24,
-     "comentarios": 1,
-     "partilhas": 12,
-     "saves": 1
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 967,
@@ -331351,6 +331396,15 @@
      "comentarios": 1,
      "partilhas": 12,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1002,
+     "alcance": 521,
+     "likes": 25,
+     "comentarios": 1,
+     "partilhas": 12,
+     "saves": 1
     }
    ],
    "estado": "publicado",
@@ -331367,17 +331421,8 @@
     "tempo_medio_s": 17.0
    },
    "publicado_em": "2026-08-18T18:05:06+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 3029,
-     "alcance": 2325,
-     "likes": 63,
-     "comentarios": 2,
-     "partilhas": 8,
-     "saves": 6
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 3029,
@@ -349368,6 +349413,15 @@
      "comentarios": 2,
      "partilhas": 8,
      "saves": 6
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 3072,
+     "alcance": 2344,
+     "likes": 64,
+     "comentarios": 2,
+     "partilhas": 8,
+     "saves": 6
     }
    ],
    "estado": "publicado",
@@ -349384,17 +349438,8 @@
     "tempo_medio_s": 21.2
    },
    "publicado_em": "2026-08-22T10:00:12+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 3393,
-     "alcance": 2663,
-     "likes": 63,
-     "comentarios": 7,
-     "partilhas": 12,
-     "saves": 5
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 3393,
@@ -367385,6 +367430,15 @@
      "comentarios": 7,
      "partilhas": 13,
      "saves": 5
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 3447,
+     "alcance": 2693,
+     "likes": 65,
+     "comentarios": 7,
+     "partilhas": 13,
+     "saves": 5
     }
    ],
    "estado": "publicado",
@@ -367401,17 +367455,8 @@
     "tempo_medio_s": 19.1
    },
    "publicado_em": "2026-08-29T09:58:25+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 2964,
-     "alcance": 2491,
-     "likes": 42,
-     "comentarios": 0,
-     "partilhas": 9,
-     "saves": 8
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 2964,
@@ -385402,6 +385447,15 @@
      "comentarios": 0,
      "partilhas": 9,
      "saves": 8
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 3026,
+     "alcance": 2531,
+     "likes": 44,
+     "comentarios": 0,
+     "partilhas": 9,
+     "saves": 8
     }
    ],
    "estado": "publicado",
@@ -385409,8 +385463,8 @@
   },
   "83": {
    "metricas": {
-    "views": 546,
-    "alcance": 317,
+    "views": 549,
+    "alcance": 320,
     "likes": 22,
     "comentarios": 2,
     "partilhas": 2,
@@ -385418,17 +385472,8 @@
     "tempo_medio_s": 11.5
    },
    "publicado_em": "2026-09-03T17:45:13+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 462,
-     "alcance": 277,
-     "likes": 20,
-     "comentarios": 2,
-     "partilhas": 2,
-     "saves": 2
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 462,
@@ -403419,12 +403464,21 @@
      "comentarios": 2,
      "partilhas": 2,
      "saves": 2
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 549,
+     "alcance": 320,
+     "likes": 22,
+     "comentarios": 2,
+     "partilhas": 2,
+     "saves": 2
     }
    ]
   },
   "84": {
    "metricas": {
-    "views": 2408,
+    "views": 2411,
     "alcance": 1813,
     "likes": 37,
     "comentarios": 0,
@@ -403433,17 +403487,8 @@
     "tempo_medio_s": 18.5
    },
    "publicado_em": "2026-09-05T10:12:34+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T20:39",
-     "views": 2309,
-     "alcance": 1749,
-     "likes": 34,
-     "comentarios": 0,
-     "partilhas": 4,
-     "saves": 4
-    },
     {
      "t": "2026-09-09T21:00",
      "views": 2309,
@@ -421434,12 +421479,21 @@
      "comentarios": 0,
      "partilhas": 4,
      "saves": 4
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2411,
+     "alcance": 1813,
+     "likes": 37,
+     "comentarios": 0,
+     "partilhas": 4,
+     "saves": 4
     }
    ]
   },
   "102": {
    "metricas": {
-    "views": 549,
+    "views": 553,
     "alcance": 328,
     "likes": 28,
     "comentarios": 2,
@@ -421448,17 +421502,8 @@
     "tempo_medio_s": 11.0
    },
    "publicado_em": "2026-09-08T17:53:41+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
-    {
-     "t": "2026-09-09T21:00",
-     "views": 408,
-     "alcance": 256,
-     "likes": 22,
-     "comentarios": 2,
-     "partilhas": 3,
-     "saves": 1
-    },
     {
      "t": "2026-09-09T22:00",
      "views": 411,
@@ -439449,21 +439494,30 @@
      "comentarios": 2,
      "partilhas": 3,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 553,
+     "alcance": 328,
+     "likes": 28,
+     "comentarios": 2,
+     "partilhas": 3,
+     "saves": 1
     }
    ]
   },
   "92": {
    "metricas": {
-    "views": 1950,
-    "alcance": 1528,
+    "views": 1953,
+    "alcance": 1531,
     "likes": 30,
     "comentarios": 0,
     "partilhas": 9,
     "saves": 3,
-    "tempo_medio_s": 16.0
+    "tempo_medio_s": 16.1
    },
    "publicado_em": "2026-09-18T19:59:47+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-18T20:00",
@@ -455088,13 +455142,22 @@
      "comentarios": 0,
      "partilhas": 9,
      "saves": 3
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1953,
+     "alcance": 1531,
+     "likes": 30,
+     "comentarios": 0,
+     "partilhas": 9,
+     "saves": 3
     }
    ]
   },
   "112": {
    "metricas": {
-    "views": 2342,
-    "alcance": 1835,
+    "views": 2347,
+    "alcance": 1840,
     "likes": 47,
     "comentarios": 0,
     "partilhas": 2,
@@ -455102,7 +455165,7 @@
     "tempo_medio_s": 29.4
    },
    "publicado_em": "2026-09-25T18:54:54+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-09-25T19:00",
@@ -468882,21 +468945,30 @@
      "comentarios": 0,
      "partilhas": 2,
      "saves": 4
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2347,
+     "alcance": 1840,
+     "likes": 47,
+     "comentarios": 0,
+     "partilhas": 2,
+     "saves": 4
     }
    ]
   },
   "114": {
    "metricas": {
-    "views": 4265,
-    "alcance": 3360,
+    "views": 4272,
+    "alcance": 3376,
     "likes": 53,
     "comentarios": 13,
     "partilhas": 7,
     "saves": 9,
-    "tempo_medio_s": 21.0
+    "tempo_medio_s": 21.1
    },
    "publicado_em": "2026-10-08T17:38:41+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-08T18:00",
@@ -479409,13 +479481,22 @@
      "comentarios": 13,
      "partilhas": 7,
      "saves": 9
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 4272,
+     "alcance": 3376,
+     "likes": 53,
+     "comentarios": 13,
+     "partilhas": 7,
+     "saves": 9
     }
    ]
   },
   "115": {
    "metricas": {
-    "views": 8238,
-    "alcance": 6879,
+    "views": 8244,
+    "alcance": 6884,
     "likes": 82,
     "comentarios": 2,
     "partilhas": 17,
@@ -479423,7 +479504,7 @@
     "tempo_medio_s": 23.0
    },
    "publicado_em": "2026-10-10T09:40:24+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-10T10:00",
@@ -489513,13 +489594,22 @@
      "comentarios": 2,
      "partilhas": 17,
      "saves": 10
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 8244,
+     "alcance": 6884,
+     "likes": 82,
+     "comentarios": 2,
+     "partilhas": 17,
+     "saves": 10
     }
    ]
   },
   "116": {
    "metricas": {
-    "views": 6566,
-    "alcance": 5713,
+    "views": 6573,
+    "alcance": 5718,
     "likes": 79,
     "comentarios": 2,
     "partilhas": 20,
@@ -489527,7 +489617,7 @@
     "tempo_medio_s": 21.9
    },
    "publicado_em": "2026-10-17T10:00:16+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-19T19:49",
@@ -499554,13 +499644,22 @@
      "comentarios": 2,
      "partilhas": 20,
      "saves": 9
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 6573,
+     "alcance": 5718,
+     "likes": 79,
+     "comentarios": 2,
+     "partilhas": 20,
+     "saves": 9
     }
    ]
   },
   "118": {
    "metricas": {
-    "views": 4314,
-    "alcance": 3418,
+    "views": 4323,
+    "alcance": 3423,
     "likes": 167,
     "comentarios": 2,
     "partilhas": 26,
@@ -499568,7 +499667,7 @@
     "tempo_medio_s": 29.4
    },
    "publicado_em": "2026-10-20T18:05:39+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-20T19:00",
@@ -509352,13 +509451,22 @@
      "comentarios": 2,
      "partilhas": 26,
      "saves": 13
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 4323,
+     "alcance": 3423,
+     "likes": 167,
+     "comentarios": 2,
+     "partilhas": 26,
+     "saves": 13
     }
    ]
   },
   "119": {
    "metricas": {
-    "views": 2108,
-    "alcance": 1586,
+    "views": 2115,
+    "alcance": 1593,
     "likes": 39,
     "comentarios": 0,
     "partilhas": 4,
@@ -509366,7 +509474,7 @@
     "tempo_medio_s": 26.4
    },
    "publicado_em": "2026-10-22T18:45:06+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-22T19:00",
@@ -518628,21 +518736,30 @@
      "comentarios": 0,
      "partilhas": 4,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2115,
+     "alcance": 1593,
+     "likes": 39,
+     "comentarios": 0,
+     "partilhas": 4,
+     "saves": 1
     }
    ]
   },
   "124": {
    "metricas": {
-    "views": 1009,
-    "alcance": 643,
+    "views": 1015,
+    "alcance": 650,
     "likes": 30,
     "comentarios": 0,
     "partilhas": 3,
     "saves": 2,
-    "tempo_medio_s": 24.6
+    "tempo_medio_s": 24.5
    },
    "publicado_em": "2026-10-27T19:00:07+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-27T19:00",
@@ -526581,21 +526698,30 @@
      "comentarios": 0,
      "partilhas": 3,
      "saves": 2
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1015,
+     "alcance": 650,
+     "likes": 30,
+     "comentarios": 0,
+     "partilhas": 3,
+     "saves": 2
     }
    ]
   },
   "117": {
    "metricas": {
-    "views": 1975,
-    "alcance": 1562,
+    "views": 1982,
+    "alcance": 1571,
     "likes": 36,
     "comentarios": 3,
     "partilhas": 3,
     "saves": 6,
-    "tempo_medio_s": 21.0
+    "tempo_medio_s": 21.1
    },
    "publicado_em": "2026-10-29T18:52:19+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-10-29T19:00",
@@ -534021,21 +534147,30 @@
      "comentarios": 3,
      "partilhas": 3,
      "saves": 6
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1982,
+     "alcance": 1571,
+     "likes": 36,
+     "comentarios": 3,
+     "partilhas": 3,
+     "saves": 6
     }
    ]
   },
   "127": {
    "metricas": {
-    "views": 2544,
-    "alcance": 2001,
-    "likes": 74,
+    "views": 2554,
+    "alcance": 2009,
+    "likes": 75,
     "comentarios": 4,
     "partilhas": 17,
     "saves": 6,
     "tempo_medio_s": 35.1
    },
    "publicado_em": "2026-11-04T19:00:05+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-04T19:00",
@@ -539949,13 +540084,22 @@
      "comentarios": 4,
      "partilhas": 17,
      "saves": 6
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2554,
+     "alcance": 2009,
+     "likes": 75,
+     "comentarios": 4,
+     "partilhas": 17,
+     "saves": 6
     }
    ]
   },
   "129": {
    "metricas": {
-    "views": 12827,
-    "alcance": 10442,
+    "views": 12840,
+    "alcance": 10458,
     "likes": 243,
     "comentarios": 9,
     "partilhas": 295,
@@ -539963,7 +540107,7 @@
     "tempo_medio_s": 23.5
    },
    "publicado_em": "2026-11-07T13:39:01+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-07T14:00",
@@ -545193,21 +545337,30 @@
      "comentarios": 9,
      "partilhas": 295,
      "saves": 26
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 12840,
+     "alcance": 10458,
+     "likes": 243,
+     "comentarios": 9,
+     "partilhas": 295,
+     "saves": 26
     }
    ]
   },
   "128": {
    "metricas": {
-    "views": 16084,
-    "alcance": 12024,
-    "likes": 545,
+    "views": 16139,
+    "alcance": 12059,
+    "likes": 549,
     "comentarios": 24,
-    "partilhas": 458,
+    "partilhas": 461,
     "saves": 140,
     "tempo_medio_s": 56.8
    },
    "publicado_em": "2026-11-08T11:00:05+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-08T11:00",
@@ -550212,21 +550365,30 @@
      "comentarios": 24,
      "partilhas": 458,
      "saves": 140
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 16139,
+     "alcance": 12059,
+     "likes": 549,
+     "comentarios": 24,
+     "partilhas": 461,
+     "saves": 140
     }
    ]
   },
   "130": {
    "metricas": {
-    "views": 866,
-    "alcance": 544,
-    "likes": 38,
+    "views": 885,
+    "alcance": 556,
+    "likes": 40,
     "comentarios": 2,
     "partilhas": 8,
     "saves": 6,
-    "tempo_medio_s": 28.4
+    "tempo_medio_s": 29.1
    },
    "publicado_em": "2026-11-10T19:29:05+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-10T20:00",
@@ -554646,21 +554808,30 @@
      "comentarios": 2,
      "partilhas": 8,
      "saves": 6
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 885,
+     "alcance": 556,
+     "likes": 40,
+     "comentarios": 2,
+     "partilhas": 8,
+     "saves": 6
     }
    ]
   },
   "131": {
    "metricas": {
-    "views": 2415,
-    "alcance": 1787,
-    "likes": 74,
+    "views": 2446,
+    "alcance": 1806,
+    "likes": 78,
     "comentarios": 2,
     "partilhas": 6,
     "saves": 6,
-    "tempo_medio_s": 29.0
+    "tempo_medio_s": 29.2
    },
    "publicado_em": "2026-11-11T12:39:34+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-11T13:00",
@@ -558909,21 +559080,30 @@
      "comentarios": 2,
      "partilhas": 6,
      "saves": 6
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2446,
+     "alcance": 1806,
+     "likes": 78,
+     "comentarios": 2,
+     "partilhas": 6,
+     "saves": 6
     }
    ]
   },
   "132": {
    "metricas": {
-    "views": 4989,
-    "alcance": 4112,
-    "likes": 128,
+    "views": 5024,
+    "alcance": 4142,
+    "likes": 129,
     "comentarios": 12,
     "partilhas": 15,
     "saves": 25,
-    "tempo_medio_s": 33.2
+    "tempo_medio_s": 33.3
    },
    "publicado_em": "2026-11-14T10:50:40+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-14T11:00",
@@ -562452,21 +562632,30 @@
      "comentarios": 12,
      "partilhas": 15,
      "saves": 25
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 5024,
+     "alcance": 4142,
+     "likes": 129,
+     "comentarios": 12,
+     "partilhas": 15,
+     "saves": 25
     }
    ]
   },
   "133": {
    "metricas": {
-    "views": 1810,
-    "alcance": 1446,
+    "views": 1837,
+    "alcance": 1460,
     "likes": 37,
     "comentarios": 4,
     "partilhas": 6,
     "saves": 6,
-    "tempo_medio_s": 20.8
+    "tempo_medio_s": 21.1
    },
    "publicado_em": "2026-11-15T11:00:03+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-15T11:00",
@@ -565743,21 +565932,30 @@
      "comentarios": 4,
      "partilhas": 6,
      "saves": 6
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1837,
+     "alcance": 1460,
+     "likes": 37,
+     "comentarios": 4,
+     "partilhas": 6,
+     "saves": 6
     }
    ]
   },
   "125": {
    "metricas": {
-    "views": 1913,
-    "alcance": 1331,
+    "views": 1947,
+    "alcance": 1358,
     "likes": 39,
     "comentarios": 2,
     "partilhas": 2,
-    "saves": 1,
-    "tempo_medio_s": 22.3
+    "saves": 2,
+    "tempo_medio_s": 22.5
    },
    "publicado_em": "2026-11-18T19:18:25+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-18T20:00",
@@ -568206,13 +568404,22 @@
      "comentarios": 2,
      "partilhas": 2,
      "saves": 1
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1947,
+     "alcance": 1358,
+     "likes": 39,
+     "comentarios": 2,
+     "partilhas": 2,
+     "saves": 2
     }
    ]
   },
   "134": {
    "metricas": {
-    "views": 2169,
-    "alcance": 1632,
+    "views": 2214,
+    "alcance": 1668,
     "likes": 48,
     "comentarios": 0,
     "partilhas": 3,
@@ -568220,7 +568427,7 @@
     "tempo_medio_s": 19.6
    },
    "publicado_em": "2026-11-21T13:29:06+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-21T14:00",
@@ -570003,21 +570210,30 @@
      "comentarios": 0,
      "partilhas": 3,
      "saves": 3
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 2214,
+     "alcance": 1668,
+     "likes": 48,
+     "comentarios": 0,
+     "partilhas": 3,
+     "saves": 3
     }
    ]
   },
   "135": {
    "metricas": {
-    "views": 5388,
-    "alcance": 4003,
+    "views": 5436,
+    "alcance": 4025,
     "likes": 107,
     "comentarios": 5,
     "partilhas": 27,
     "saves": 27,
-    "tempo_medio_s": 48.3
+    "tempo_medio_s": 48.0
    },
    "publicado_em": "2026-11-22T13:29:21+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-22T14:00",
@@ -571557,21 +571773,30 @@
      "comentarios": 5,
      "partilhas": 27,
      "saves": 27
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 5436,
+     "alcance": 4025,
+     "likes": 107,
+     "comentarios": 5,
+     "partilhas": 27,
+     "saves": 27
     }
    ]
   },
   "136": {
    "metricas": {
-    "views": 1754,
-    "alcance": 1307,
+    "views": 1800,
+    "alcance": 1343,
     "likes": 46,
     "comentarios": 0,
     "partilhas": 16,
     "saves": 4,
-    "tempo_medio_s": 25.9
+    "tempo_medio_s": 26.0
    },
    "publicado_em": "2026-11-24T19:29:51+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-24T20:00",
@@ -572580,21 +572805,30 @@
      "comentarios": 0,
      "partilhas": 16,
      "saves": 4
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 1800,
+     "alcance": 1343,
+     "likes": 46,
+     "comentarios": 0,
+     "partilhas": 16,
+     "saves": 4
     }
    ]
   },
   "137": {
    "metricas": {
-    "views": 3323,
-    "alcance": 2591,
-    "likes": 68,
+    "views": 3401,
+    "alcance": 2652,
+    "likes": 69,
     "comentarios": 0,
     "partilhas": 7,
     "saves": 10,
-    "tempo_medio_s": 24.0
+    "tempo_medio_s": 24.2
    },
    "publicado_em": "2026-11-25T19:05:18+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-25T20:00",
@@ -573387,21 +573621,30 @@
      "comentarios": 0,
      "partilhas": 7,
      "saves": 10
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 3401,
+     "alcance": 2652,
+     "likes": 69,
+     "comentarios": 0,
+     "partilhas": 7,
+     "saves": 10
     }
    ]
   },
   "138": {
    "metricas": {
-    "views": 913,
-    "alcance": 634,
-    "likes": 35,
+    "views": 987,
+    "alcance": 700,
+    "likes": 39,
     "comentarios": 0,
-    "partilhas": 3,
+    "partilhas": 4,
     "saves": 3,
-    "tempo_medio_s": 51.3
+    "tempo_medio_s": 50.5
    },
    "publicado_em": "2026-11-26T19:17:56+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-26T20:00",
@@ -573951,21 +574194,30 @@
      "comentarios": 0,
      "partilhas": 3,
      "saves": 3
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 987,
+     "alcance": 700,
+     "likes": 39,
+     "comentarios": 0,
+     "partilhas": 4,
+     "saves": 3
     }
    ]
   },
   "139": {
    "metricas": {
-    "views": 3999,
-    "alcance": 3140,
-    "likes": 99,
+    "views": 4163,
+    "alcance": 3245,
+    "likes": 105,
     "comentarios": 10,
-    "partilhas": 6,
+    "partilhas": 22,
     "saves": 13,
-    "tempo_medio_s": 27.6
+    "tempo_medio_s": 28.0
    },
    "publicado_em": "2026-11-28T10:43:33+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-11-28T11:00",
@@ -574119,21 +574371,30 @@
      "comentarios": 10,
      "partilhas": 6,
      "saves": 13
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 4163,
+     "alcance": 3245,
+     "likes": 105,
+     "comentarios": 10,
+     "partilhas": 22,
+     "saves": 13
     }
    ]
   },
   "140": {
    "metricas": {
-    "views": 50757,
-    "alcance": 37340,
-    "likes": 1673,
-    "comentarios": 97,
-    "partilhas": 1983,
-    "saves": 330,
-    "tempo_medio_s": 30.5
+    "views": 65477,
+    "alcance": 48760,
+    "likes": 2239,
+    "comentarios": 140,
+    "partilhas": 2876,
+    "saves": 422,
+    "tempo_medio_s": 29.7
    },
    "publicado_em": "2026-12-03T19:00:03+0000",
-   "atualizado": "2026-12-04T13:30",
+   "atualizado": "2026-12-04T21:52",
    "historico": [
     {
      "t": "2026-12-04T00:55",
@@ -574152,25 +574413,23 @@
      "comentarios": 97,
      "partilhas": 1983,
      "saves": 330
+    },
+    {
+     "t": "2026-12-04T21:52",
+     "views": 65477,
+     "alcance": 48760,
+     "likes": 2239,
+     "comentarios": 140,
+     "partilhas": 2876,
+     "saves": 422
     }
    ]
   }
  },
  "_leia-me": "Editado via dashboard (botão Exportar) ou à mão. IAs: este ficheiro é o estado operacional do pipeline — estados, datas de publicação, métricas e aprendizagens por vídeo.",
- "ultima_sincronizacao": "2026-12-04T13:30",
+ "ultima_sincronizacao": "2026-12-04T21:52",
  "canal": {
   "historico": [
-   {
-    "t": "2026-09-09T21:00",
-    "seguidores": 258,
-    "a_seguir": 239,
-    "publicacoes": 42,
-    "alcance_dia": 307,
-    "visitas_perfil": 20,
-    "contas_interagiram": 27,
-    "interacoes": 38,
-    "cliques_bio": 0
-   },
    {
     "t": "2026-09-09T22:00",
     "seguidores": 258,
@@ -596158,6 +596417,17 @@
     "contas_interagiram": 2570,
     "interacoes": 6789,
     "cliques_bio": 0
+   },
+   {
+    "t": "2026-12-04T21:52",
+    "seguidores": 780,
+    "a_seguir": 273,
+    "publicacoes": 75,
+    "alcance_dia": 51008,
+    "visitas_perfil": 503,
+    "contas_interagiram": 3428,
+    "interacoes": 9112,
+    "cliques_bio": 0
    }
   ],
   "demografia": {
@@ -596193,7 +596463,7 @@
     "55-64": 109,
     "65+": 54
    },
-   "atualizado": "2026-12-04T13:30"
+   "atualizado": "2026-12-04T21:52"
   },
   "demografia_historico": [
    {
